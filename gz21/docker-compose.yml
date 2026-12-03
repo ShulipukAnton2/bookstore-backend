@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: gz12-postgres
+    environment:
+      POSTGRES_DB: gz12_books
+      POSTGRES_USER: gz12
+      POSTGRES_PASSWORD: gz12
+    ports:
+      - "5432:5432"
+    volumes:
+      - gz12-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gz12 -d gz12_books"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  gz12-pgdata:
