@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-books
+      author: student
+      changes:
+        - createTable:
+            tableName: books
+            columns:
+              - column: {name: id, type: BIGINT, autoIncrement: true, constraints: {primaryKey: true, nullable: false}}
+              - column: {name: title, type: VARCHAR(200), constraints: {nullable: false}}
+              - column: {name: author, type: VARCHAR(160), constraints: {nullable: false}}
+              - column: {name: price, type: 'DECIMAL(10,2)', constraints: {nullable: false}}

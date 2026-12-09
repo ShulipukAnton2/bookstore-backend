@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-books.yaml
+  - include:
+      file: db/changelog/002-seed-books.yaml
+  - changeSet:
+      id: 003-h2-view
+      author: student
+      changes:
+        - createView:
+            viewName: books_discounted
+            selectQuery: SELECT id, title, author, price FROM books WHERE price < 200.00

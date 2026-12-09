@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-view-and-function
+      author: student
+      changes:
+        - sql:
+            splitStatements: false
+            sql: CREATE VIEW books_discounted AS SELECT id, title, author, price FROM books WHERE price < 200.00
+        - sql:
+            splitStatements: false
+            sql: CREATE FUNCTION count_books_by_author(author_name VARCHAR) RETURNS BIGINT LANGUAGE SQL STABLE AS $$ SELECT COUNT(*) FROM books WHERE LOWER(author) = LOWER(author_name) $$

@@ -1,0 +1,125 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-books
+      author: student
+      changes:
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 01"}
+              - column: {name: author, value: "Автор 1"}
+              - column: {name: price, valueNumeric: "120.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 02"}
+              - column: {name: author, value: "Автор 2"}
+              - column: {name: price, valueNumeric: "140.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 03"}
+              - column: {name: author, value: "Автор 3"}
+              - column: {name: price, valueNumeric: "160.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 04"}
+              - column: {name: author, value: "Автор 4"}
+              - column: {name: price, valueNumeric: "180.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 05"}
+              - column: {name: author, value: "Автор 5"}
+              - column: {name: price, valueNumeric: "200.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 06"}
+              - column: {name: author, value: "Автор 1"}
+              - column: {name: price, valueNumeric: "220.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 07"}
+              - column: {name: author, value: "Автор 2"}
+              - column: {name: price, valueNumeric: "240.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 08"}
+              - column: {name: author, value: "Автор 3"}
+              - column: {name: price, valueNumeric: "260.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 09"}
+              - column: {name: author, value: "Автор 4"}
+              - column: {name: price, valueNumeric: "280.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 10"}
+              - column: {name: author, value: "Автор 5"}
+              - column: {name: price, valueNumeric: "300.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 11"}
+              - column: {name: author, value: "Автор 1"}
+              - column: {name: price, valueNumeric: "320.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 12"}
+              - column: {name: author, value: "Автор 2"}
+              - column: {name: price, valueNumeric: "340.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 13"}
+              - column: {name: author, value: "Автор 3"}
+              - column: {name: price, valueNumeric: "360.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 14"}
+              - column: {name: author, value: "Автор 4"}
+              - column: {name: price, valueNumeric: "380.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 15"}
+              - column: {name: author, value: "Автор 5"}
+              - column: {name: price, valueNumeric: "400.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 16"}
+              - column: {name: author, value: "Автор 1"}
+              - column: {name: price, valueNumeric: "420.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 17"}
+              - column: {name: author, value: "Автор 2"}
+              - column: {name: price, valueNumeric: "440.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 18"}
+              - column: {name: author, value: "Автор 3"}
+              - column: {name: price, valueNumeric: "460.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 19"}
+              - column: {name: author, value: "Автор 4"}
+              - column: {name: price, valueNumeric: "480.00"}
+        - insert:
+            tableName: books
+            columns:
+              - column: {name: title, value: "Книга 20"}
+              - column: {name: author, value: "Автор 5"}
+              - column: {name: price, valueNumeric: "500.00"}

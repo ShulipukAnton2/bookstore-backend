@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Local H2" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="pz23" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="ua.viti.pz23.Pz23Application" />
+    <option name="PROGRAM_PARAMETERS" value="--spring.profiles.active=h2" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

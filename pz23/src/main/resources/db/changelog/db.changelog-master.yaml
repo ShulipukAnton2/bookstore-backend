@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-books.yaml
+  - include:
+      file: db/changelog/002-seed-books.yaml
+  - include:
+      file: db/changelog/003-view-and-function.yaml
