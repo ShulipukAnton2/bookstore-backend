@@ -1,0 +1,70 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-equipment
+      author: student
+      changes:
+        - createTable:
+            tableName: equipment
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(160)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: description
+                  type: VARCHAR(2400)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: category
+                  type: VARCHAR(80)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: price
+                  type: NUMERIC(10,2)
+                  constraints:
+                    nullable: false
+        - insert:
+            tableName: equipment
+            columns:
+              - column: {name: name, value: "Мультиметр цифровий"}
+              - column: {name: description, value: "Вимірювання напруги та струму для лабораторних робіт з електроніки"}
+              - column: {name: category, value: "Вимірювальні прилади"}
+              - column: {name: price, valueNumeric: 1250.00}
+        - insert:
+            tableName: equipment
+            columns:
+              - column: {name: name, value: "Осцилограф навчальний"}
+              - column: {name: description, value: "Осцилограф для дослідження сигналів та електричних коливань"}
+              - column: {name: category, value: "Вимірювальні прилади"}
+              - column: {name: price, valueNumeric: 8900.00}
+        - insert:
+            tableName: equipment
+            columns:
+              - column: {name: name, value: "Набір викруток"}
+              - column: {name: description, value: "Ізольовані викрутки для монтажу та ремонту електроніки"}
+              - column: {name: category, value: "Інструменти"}
+              - column: {name: price, valueNumeric: 640.00}
+        - insert:
+            tableName: equipment
+            columns:
+              - column: {name: name, value: "Паяльна станція"}
+              - column: {name: description, value: "Регульована станція для паяння плат та електронних компонентів"}
+              - column: {name: category, value: "Інструменти"}
+              - column: {name: price, valueNumeric: 3750.00}
+        - insert:
+            tableName: equipment
+            columns:
+              - column: {name: name, value: "Навчальний маршрутизатор"}
+              - column: {name: description, value: "Маршрутизатор для практики налаштування локальних комп'ютерних мереж"}
+              - column: {name: category, value: "Мережеве обладнання"}
+              - column: {name: price, valueNumeric: 4200.00}

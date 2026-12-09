@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/001-create-equipment.yaml
+  - include:
+      file: db/changelog/changes/002-full-text-search.yaml
